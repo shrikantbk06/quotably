@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import './App.css'
+import { motion } from 'framer-motion';
 
 function App() {
   const [quote, setQuote] = useState('');
@@ -28,9 +29,33 @@ function App() {
     <div className='app-container'>
       <h1>Quotably</h1>
       <div className='quote-box'>
-        <p className='quote'>"{quote}"</p>
-        <p className='author'>- {author}</p>
-        <button onClick={fetchQuote}>New Quote</button>
+        <motion.p
+          key={quote}
+          className="quote"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4 }}
+        >
+          {quote}
+        </motion.p>
+
+        <motion.p
+          key={author}
+          className="author"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4 }}
+        >
+          — {author}
+        </motion.p>
+        <motion.button
+          whileTap={{ scale: 0.95 }}
+          whileHover={{ scale: 1.05 }}
+          onClick={fetchQuote}
+        >
+          New Quote
+        </motion.button>
+
       </div>
     </div>
   );
