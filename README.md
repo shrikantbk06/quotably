@@ -1,12 +1,37 @@
-# React + Vite
+# Quotably
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Quotably** is a minimal and elegant Quote of the Day web app built with **React + Vite**. It fetches random inspirational quotes from the [Quotable API](https://api.quotable.io/) and displays them with smooth animations and a modern dark theme.
 
-Currently, two official plugins are available:
+> 🎉 Live Demo: [quotably-two.vercel.app](https://quotably-two.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔁 Fetches a new random quote on button click
+- ✨ Smooth fade-in animation using Framer Motion
+- 🌙 Clean and responsive dark-themed UI
+- ⚛️ Built using React + Vite
+- 🎯 Great beginner project for API usage & component design
+
+---
+
+## 🚀 Tech Stack
+
+| Tool        | Purpose                          |
+|-------------|----------------------------------|
+| [React](https://reactjs.org/) | UI Library                      |
+| [Vite](https://vitejs.dev/)  | Build Tool / Dev Server         |
+| [Framer Motion](https://www.framer.com/motion/) | Animations                   |
+| [Quotable API](https://api.quotable.io/) | Quote data source             |
+| [Vercel](https://vercel.com/) | Deployment platform             |
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/your-username/quotably.git
+cd quotably
+npm install
+npm run dev
